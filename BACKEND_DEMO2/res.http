@@ -1,0 +1,86 @@
+### read all users
+GET  http://localhost:4000/user-api/users
+
+
+### read user by id
+###
+GET  http://localhost:4000/user-api/users/69838a88ebd8e178c03f3474
+
+
+### create a new user
+POST http://localhost:4000/user-api/users
+Content-Type: application/json
+
+{
+    "username":"sahas",
+    "password":"sahas",
+    "age":19
+}
+
+
+### update user by userid
+PUT http://localhost:4000/user-api/users/69838a88ebd8e178c03f3474
+Content-Type: application/json
+
+{
+    "username":"sahas",
+    "password":"sahas",
+    "age":25
+}
+
+
+### delete user by objectid
+DELETE  http://localhost:4000/user-api/users/69838a88ebd8e178c03f3474
+
+
+
+
+### create product---------------------------------------------------
+###
+POST http://localhost:4000/product-api/products
+Content-Type: application/json
+
+{
+    "productid":100,
+    "productName":"iphone",
+    "price":10000
+}
+
+
+### read the product
+###
+GET http://localhost:4000/product-api/products
+
+
+### get product by productid
+###
+GET  http://localhost:4000/product-api/products/69838c6c499dee758c810d16
+
+
+### update the product by productid
+###
+PUT http://localhost:4000/product-api/products/69838c6c499dee758c810d16
+Content-Type: application/json
+
+{
+    "productid":100,
+    "productName":"iphone",
+    "price":20000
+}
+
+
+
+
+#### user authen req
+POST http://localhost:4000/user-api/auth
+Content-Type: application/json
+
+{
+    "username":"sahas",
+    "password":"sahas",
+    "age":19
+
+}
+### request for protected route
+###
+GET http://localhost:4000/user-api/test 

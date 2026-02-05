@@ -1,0 +1,96 @@
+###To Read the users
+GET http://localhost:3000/user-api/users
+
+
+###creating new user
+POST http://localhost:3000/user-api/user
+Content-Type: application/json
+
+{
+    "id":100,
+    "name":"Sarah",
+    "age":19
+}
+
+###udpating the user
+###
+PUT http://127.0.0.1:3000/user-api/user/
+Content-Type: application/json
+
+{
+    "id":100,
+    "name":"Sahas",
+    "age":20
+}
+
+### reading an user by userid
+###
+GET http://localhost:3000/user-api/users/100
+
+
+### deleting the user by userid
+###
+DELETE http://127.0.0.1:3000/user-api/user/100
+
+
+
+
+###PRODUCT-------------------------------------------------------
+###get all products
+GET http://localhost:3000/product-api/products
+
+###
+
+
+### create a new product
+POST http://localhost:3000/product-api/product
+Content-Type: application/json
+
+{
+    "id":100,
+    "name":"TV",
+    "price":20000,
+    "brand":"MI"
+}
+
+###update product
+###
+PUT http://localhost:3000/product-api/product
+Content-Type: application/json
+
+{
+    "id":100,
+    "name":"TV",
+    "price":50000,
+    "brand":"MI"
+}
+
+### new the product
+###
+
+POST http://localhost:3000/product-api/product
+Content-Type: application/json
+
+{
+    "id":200,
+    "name":"CAR",
+    "price":300000,
+    "brand":"BMW"
+}
+
+###
+
+GET http://localhost:3000/product-api/products/100
+
+###
+
+GET http://localhost:3000/product-api/products-name/TV
+
+###
+
+GET http://localhost:3000/product-api/products-brand/BMW
+
+###
+
+DELETE http://localhost:3000/product-api/product/100
+
